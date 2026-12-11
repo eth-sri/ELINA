@@ -139,7 +139,7 @@ void Matrix<T>::mvm(Vector<Tr>& dest, const Vector<Tr>& rhs) const
 {
 	const int lgBlockSize = 8;
 	const int blockSize = 1<<lgBlockSize;
-	const int sharedSize = blockSize * sizeof(Intv<T>);
+	const int sharedSize = blockSize * sizeof(Intv<Tr>);
 	assert(rhs.size() == n_);
 
 	dest.resize(m_, true);
